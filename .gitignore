@@ -1,0 +1,20 @@
+# Python bytecode and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Local Database (Devvincii Grid coordinator state)
+*.db
+grid.db
+
+# Unique Node Identifier (Must remain unique per machine instance)
+node_id.txt
+
+# Environment secrets / configuration (Optional, if added later)
+.env
+
+# Virtual environments (Best practice in case you add one later)
+venv/
+.venv/
+env/

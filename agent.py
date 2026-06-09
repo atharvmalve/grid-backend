@@ -10,7 +10,7 @@ import psutil
 # ==========================================
 # CONFIGURATION
 # ==========================================
-SERVER_URL = "http://localhost:8000"
+SERVER_URL = "https://grid-backend-bice.vercel.app"
 HEARTBEAT_INTERVAL = 10
 NODE_ID_FILE = "node_id.txt"
 REQUEST_TIMEOUT = 5

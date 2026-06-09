@@ -17,7 +17,13 @@ logging.basicConfig(
 )
 logger = logging.getLogger("DevvinciiGrid")
 
-DATABASE_URL = "sqlite:///./grid.db"
+import os
+
+# Check if running on Vercel, if so, force SQLite into /tmp
+if os.environ.get("VERCEL"):
+    DATABASE_URL = "sqlite:////tmp/grid.db"
+else:
+    DATABASE_URL = "sqlite:///./grid.db"
 HEARTBEAT_THRESHOLD_SECONDS = 30
 
 # ==========================================
